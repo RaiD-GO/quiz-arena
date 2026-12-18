@@ -15,7 +15,7 @@ Buzzern geht mit dem roten Knopf am Handy oder PC, am PC auch mit der Leertaste.
 
 ## Gut zu wissen
 
-- Die Geräte verbinden sich über einen **kostenlosen öffentlichen MQTT-Server**: EMQX, als Ausweich HiveMQ oder Mosquitto. Wer den Raum-Code kennt, kann beitreten. Gib deshalb keine privaten Infos in Namen oder Fragen ein.
+- Die Geräte verbinden sich über einen **kostenlosen öffentlichen MQTT-Server**: EMQX, als Ausweich HiveMQ oder Mosquitto. Wer den Link kennt, kann mitspielen. Gib deshalb keine privaten Infos in Namen oder Fragen ein.
 - Die Fragen bleiben **nur im Browser des Casters** gespeichert. Mit „Alle Fragen als Text kopieren“ im Fragen-Editor kannst du sie sichern oder auf ein anderes Gerät übertragen.
 - Antwortet ein Server nicht, wechseln alle Geräte nach einigen Sekunden automatisch zum nächsten.
 - Alle, die den Link öffnen, landen im selben Spiel.
